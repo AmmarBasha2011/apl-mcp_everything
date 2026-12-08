@@ -1,0 +1,20 @@
+{
+  "name": "mcp_everything",
+  "package": "mcp-everything",
+  "version": "1.0.0",
+  "title": "مكتبة mcp_everything للغة APL",
+  "description": "مكتبة mcp_everything للغة APL. كلمات عربية للغة APL تلف حزمة mcp_everything.",
+  "entry": "mcp_everything_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcp-everything"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcp_everything"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcp_everything"
+}
